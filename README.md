@@ -31,6 +31,8 @@ This repository provides an overview of all resources for the paper ["s1: Simple
 - [Known Issues](#known-issues)
 - [Citation](#citation)
 
+Keep the [training](train) and [evaluation](eval) runs tied to a specific [dataset](data) revision. For a small comparison, use identical questions and generation settings while varying only the token budget. Record truncation separately from incorrect answers. [Dependencies](requirements.txt)
+
 ### Artifacts
 
 - **Paper**: https://arxiv.org/abs/2501.19393
